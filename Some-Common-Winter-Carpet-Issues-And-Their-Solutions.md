@@ -16,7 +16,7 @@ These are the solutions when the carpet gets dirty. But, how wonderful and conve
 
 **Use a shoe rack:** Keep a shoe rack next to the snow mat and ask your family members and visitors to leave their shoes on the rack. This step would almost completely eradicate the dirt problem in winter and summer, both. Keep pairs of slipper in the shoe rack to avoid inconvenience to the guests.
 
-Also Read: [Easy Solutions To Common Carpet Issues in Winter](http://www.samedaypros.com/blog/carpet-cleaning/easy-solutions-common-carpet-issues-winter)
+Also Read: [DIY Carpet Cleaning Solution Ideas and Spot Removal Guide](http://www.samedaypros.com/blog/carpet-cleaning/diy-carpet-cleaning-solution-ideas-and-spot-removal-guide)
 
 **Christmas Tree**
 
