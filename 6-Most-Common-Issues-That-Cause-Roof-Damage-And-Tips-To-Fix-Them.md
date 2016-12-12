@@ -10,6 +10,8 @@ High-speed winds can cause extensive damage to your roof by blowing off the enti
 
 This issue is something that you cannot fix on your own. So, you would need to call your [roofing repair service](http://www.samedaypros.com/roof-repair) and have them repair the blown off part or install an entirely new roofing.
 
+![](https://cdn.pixabay.com/photo/2014/11/29/08/08/explosion-549662_960_720.jpg)
+
 **2. Severe structural damage and how to fix it:**
 
 Blow-off damages are a minuscule part of havoc that high-speed winds can wreak. Significant structural damage to the roof is caused by fallen tree limbs or entire trees, due to heavy storms. The impact of on depends upon the size of the tree; so, if you have large trees around your house that are very old or rotten, get rid if them immediately. This issue is fixed depending on the damage caused. If the damaged area is small and worth repairing, then it is repaired; if not, then the whole roof is replaced. Your roofing repair experts would be able to give you a better idea of the picture.
@@ -20,16 +22,15 @@ Roof shingles, made of asphalt and wood, simply wear out with time and show sign
 
 Fixing shingles is an easy task, provided that the damage is not extensive. That’s why we recommend regular upkeep of the roof so that you know what’s wrong with it and could call roofing repair service to fix it before it gets too late.
 
-![](https://cdn.pixabay.com/photo/2014/11/29/08/08/explosion-549662_960_720.jpg)
-
 **4. Roof leak and how to fix it:**
 
 Roof leak could be a tough task to find because the reasons for the leak could be many. A popped nail hole could be the cause of a leaking [roof](https://en.wikipedia.org/wiki/Roof), or damaged or cracked flashing could be the culprit. Even the water backed up by the ice dams build-up could be the reason behind the leak. The worst thing that the point of the leak inside your house may or may not be the actual source of the leak. So, unless your roof has been punctured by a massive tree branch, detecting a roof leak could be tough. How would you fix an issue when you don't even know its cause? That’s why you should call an experienced roofing repair pro to handle the situation. They would check for popped nail holes, cracks and damages in the chimney and vents flashing, damaged shingles, etc. to the point of leakage and would fix it properly so that it doesn’t bother you in future.
 
+https://cdn.pixabay.com/photo/2014/10/04/18/31/rain-gutter-473845_960_720.jpg
+
 **5. Damaged gutters and how to fix it:**
 
 Gutters are an essential part of the roof and maintaining clean gutters can significantly help in roof maintenance. Clean gutters help in proper water drainage from the roof and prevent the basement flooding and wall damages. Gutters can get damaged by small dents or bends caused by impacts or animals. Gutters can also pull loose if fascia boards have been weakened by wood rot. Plus, gutter clogging is also the reason for various water damages to the property. The best way to avoid such problems is to keep the gutters clean. If your gutters are broken, dented or loose, call your roofing repair service immediately and get them repaired or replaced, if necessary.
-
 
 **6. Extra roofing layers and how to fix it:**
 
