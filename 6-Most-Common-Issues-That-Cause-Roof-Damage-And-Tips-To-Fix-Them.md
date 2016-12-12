@@ -26,7 +26,7 @@ Fixing shingles is an easy task, provided that the damage is not extensive. That
 
 Roof leak could be a tough task to find because the reasons for the leak could be many. A popped nail hole could be the cause of a leaking [roof](https://en.wikipedia.org/wiki/Roof), or damaged or cracked flashing could be the culprit. Even the water backed up by the ice dams build-up could be the reason behind the leak. The worst thing that the point of the leak inside your house may or may not be the actual source of the leak. So, unless your roof has been punctured by a massive tree branch, detecting a roof leak could be tough. How would you fix an issue when you don't even know its cause? That’s why you should call an experienced roofing repair pro to handle the situation. They would check for popped nail holes, cracks and damages in the chimney and vents flashing, damaged shingles, etc. to the point of leakage and would fix it properly so that it doesn’t bother you in future.
 
-https://cdn.pixabay.com/photo/2014/10/04/18/31/rain-gutter-473845_960_720.jpg
+![](https://cdn.pixabay.com/photo/2014/10/04/18/31/rain-gutter-473845_960_720.jpg)
 
 **5. Damaged gutters and how to fix it:**
 
